@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,202 +14,35 @@
         <h1>CareConnect</h1>
 
         <nav>
-    <a href="index.html">🏠 Home</a>
-    <a href="learn.html">📚 Learn</a>
-    <a href="safety.html">🛡️ Safety</a>
-    <a href="quiz.html">🧠 Quiz</a>
-    <a href="feedback.html">💬 Feedback</a>
-</nav>
+            <a href="index.html">🏠 Home</a>
+            <a href="learn.html">📚 Learn</a>
+            <a href="safety.html">🛡️ Safety</a>
+            <a href="quiz.html">🧠 Quiz</a>
+            <a href="feedback.html">💬 Feedback</a>
+        </nav>
     </header>
 
     <!-- Home Section -->
-   <section id="home" class="hero">
+    <section id="home" class="hero">
 
-    <div class="hero-content">
+        <div class="hero-content">
 
-        <p class="welcome">WELCOME TO CARECONNECT</p>
+            <p class="welcome">WELCOME TO CARECONNECT</p>
 
-        <h2>Making Technology Simple for Everyone!</h2>
+            <h2>Making Technology Simple for Everyone!</h2>
 
-        <p>
-            Empowering senior citizens to explore the digital world
-            with confidence, independence and safety.
-        </p>
+            <p>
+                Empowering senior citizens to explore the digital world
+                with confidence, independence and safety.
+            </p>
 
-        <div class="hero-buttons">
-            <a href="#learn" class="btn">Start Learning</a>
-            <a href="#safety" class="btn secondary-btn">Stay Safe Online</a>
-        </div>
-
-    </div>
-
-</section>
-    <!-- Learning Section -->
-    <section id="learn">
-        <h2>Learn Digital Skills</h2>
-        <p>Explore simple tutorials to learn everyday smartphone skills.</p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>WhatsApp</h3>
-                <p>Learn to send messages, photos and make video calls.</p>
-                <button onclick="showTip('WhatsApp')">Learn More</button>
-            </div>
-
-            <div class="card">
-                <h3>Google Maps</h3>
-                <p>Learn to find places and understand directions.</p>
-                <button onclick="showTip('Google Maps')">Learn More</button>
-            </div>
-
-            <div class="card">
-                <h3>Online Services</h3>
-                <p>Understand how to access useful online services safely.</p>
-                <button onclick="showTip('Online Services')">Learn More</button>
-            </div>
-
-            <div class="card">
-                <h3>Video Calling</h3>
-                <p>Learn to connect with family and friends through video calls.</p>
-                <button onclick="showTip('Video Calling')">Learn More</button>
+            <div class="hero-buttons">
+                <a href="learn.html" class="btn">Start Learning</a>
+                <a href="safety.html" class="btn secondary-btn">Stay Safe Online</a>
             </div>
 
         </div>
 
-        <div id="tip-box"></div>
-        <div class="voice-controls">
-    <button onclick="readInstructions()">
-        🔊 Read Instructions
-    </button>
-
-    <button onclick="stopReading()">
-        ⏹ Stop Reading
-    </button>
-</div>
-    </section>
-
-    <!-- Digital Safety Section -->
-    <section id="safety">
-        <h2>Stay Safe Online</h2>
-
-        <div class="safety-box">
-            <h3>Important Digital Safety Tips</h3>
-
-            <ul>
-                <li>Never share your OTP or passwords with anyone.</li>
-                <li>Do not click on suspicious links.</li>
-                <li>Be careful when receiving unknown calls or messages.</li>
-                <li>Never share your banking details with strangers.</li>
-                <li>Ask a trusted person if you are unsure about a message.</li>
-            </ul>
-        </div>
-    </section>
-    <!-- Digital Safety Quiz -->
-<section id="quiz">
-
-    <h2>Test Your Digital Safety Knowledge</h2>
-
-    <p>Answer these simple questions to check what you have learned.</p>
-
-    <div class="quiz-box">
-
-        <form id="quizForm">
-
-            <div class="question">
-                <h3>1. Should you share your OTP with strangers?</h3>
-
-                <label>
-                    <input type="radio" name="q1" value="wrong">
-                    Yes
-                </label>
-
-                <label>
-                    <input type="radio" name="q1" value="correct">
-                    No
-                </label>
-            </div>
-
-            <div class="question">
-                <h3>2. What should you do with suspicious links?</h3>
-
-                <label>
-                    <input type="radio" name="q2" value="correct">
-                    Avoid clicking them
-                </label>
-
-                <label>
-                    <input type="radio" name="q2" value="wrong">
-                    Open them immediately
-                </label>
-            </div>
-
-            <div class="question">
-                <h3>3. Should you use strong passwords?</h3>
-
-                <label>
-                    <input type="radio" name="q3" value="correct">
-                    Yes
-                </label>
-
-                <label>
-                    <input type="radio" name="q3" value="wrong">
-                    No
-                </label>
-            </div>
-
-            <div class="question">
-                <h3>4. What should you do if you receive a suspicious bank call?</h3>
-
-                <label>
-                    <input type="radio" name="q4" value="correct">
-                    End the call and contact your bank through its official number
-                </label>
-
-                <label>
-                    <input type="radio" name="q4" value="wrong">
-                    Share your banking information
-                </label>
-            </div>
-
-            <button type="submit">Submit Quiz</button>
-
-        </form>
-
-        <div id="quizResult"></div>
-
-    </div>
-
-</section>
-
-    <!-- Feedback Section -->
-    <section id="feedback">
-        <h2>Share Your Feedback</h2>
-
-        <p>Tell us about your learning experience.</p>
-
-        <form id="feedbackForm">
-
-            <label for="name">Your Name</label>
-            <input type="text" id="name" placeholder="Enter your name" required>
-
-            <label for="experience">Was this website helpful?</label>
-
-            <select id="experience" required>
-                <option value="">Select an option</option>
-                <option value="Very Helpful">Very Helpful</option>
-                <option value="Helpful">Helpful</option>
-                <option value="Needs Improvement">Needs Improvement</option>
-            </select>
-
-            <label for="comments">Your Suggestions</label>
-            <textarea id="comments" placeholder="Write your suggestions"></textarea>
-
-            <button type="submit">Submit Feedback</button>
-
-        </form>
-
-        <p id="feedbackMessage"></p>
     </section>
 
     <!-- Footer -->
